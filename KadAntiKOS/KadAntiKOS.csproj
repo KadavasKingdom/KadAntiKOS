@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+	<!-- Settable (Version, etc) -->
+	<PropertyGroup>
+		<RepositoryUrl>https://github.com/KadavasKingdom/KadAntiKOS</RepositoryUrl>
+		<PackageProjectUrl>https://github.com/KadavasKingdom/KadAntiKOS</PackageProjectUrl>
+		<Authors>KadavasKingdom</Authors>
+		<Copyright>(c) 2026 KadavasKingdom</Copyright>
+		<Version>0.2.0</Version>
+		<FileVersion>$(Verion)</FileVersion>
+		<DateAndTime>$([System.DateTime]::UtcNow.ToString('yy'))$([System.DateTime]::UtcNow.DayOfYear.ToString('000'))$([System.DateTime]::UtcNow.ToString('HHmm'))</DateAndTime>
+		<PackageVersion>$(Version).$(DateAndTime)</PackageVersion>
+		<PackageId>KadavasKingdom.KadAntiKOS</PackageId>
+		<PackageTags>scpsl;labapi;labapi-plugin</PackageTags>
+		<Description>AntiKOS plugin from KadavasKingdom.</Description>
+	</PropertyGroup>
+	
+	<!-- Nuget References -->
+	<ItemGroup>
+	  <PackageReference Include="KadavasKingdom.LabApiExtensions" Version="0.5.0.263422130" />
+	</ItemGroup>
+
+	<!-- DLL References -->
+	<ItemGroup>
+		<Reference Include="DigitalDust" Private="false" />
+		<Reference Include="Northwood.SCPSL" Private="false" />
+	</ItemGroup>
+</Project>
