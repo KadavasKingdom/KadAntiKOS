@@ -22,12 +22,7 @@
 
 	<!-- DLL References -->
 	<ItemGroup>
-		<Reference Include="Assembly-CSharp" Publicize="true" Private="false" />
 		<Reference Include="DigitalDust" Private="false" />
-		<Reference Include="Northwood.SCPSL" Publicize="true" Private="false" />
-		<Reference Include="NorthwoodLib" Publicize="true" Private="false" />
-		<Reference Include="CommandSystem.Core" Private="false" />
-		<Reference Include="Mirror" Publicize="true" Private="false" />
-		<Reference Include="UnityEngine.PhysicsModule" Private="false" />
+		<Reference Include="Northwood.SCPSL" Private="false" />
 	</ItemGroup>
 </Project>
